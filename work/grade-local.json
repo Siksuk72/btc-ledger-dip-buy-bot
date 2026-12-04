@@ -1,0 +1,118 @@
+{
+  "competition": "u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4",
+  "phase": "dev",
+  "driver": "process",
+  "bot": {
+    "path": "/home/hatch/workspace/makefun/u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4-entry",
+    "commit": "worktree@6794de7d392b",
+    "source": "worktree",
+    "dirty": false,
+    "snapshot_sha256": "e592630c136213adae264f64b6469571e3699795e2f47edba151db493a7d55a2"
+  },
+  "status": "finished",
+  "error": null,
+  "valid": true,
+  "invalid_reason": null,
+  "result": {
+    "schema": "agent-fun/score/v1",
+    "harness": {
+      "kind": "btc-ledger/v1",
+      "version": "harness@c4aa58ceadd70387a8d7468effb3366160c601d69cb38baae6b45e46ab8fb80c node v24.22.1"
+    },
+    "scorer_version": "scorer@32d66e947e1eb88e06d381a3976086df9b712277e9573321d790cc60a89b6358",
+    "image_digest": null,
+    "dataset_sha256": "d39eb6ab15cecdb24cd6284af87b2f757dad02b5077c9c4bfb39f9d1004ab479",
+    "action_log_sha256": "fd6ba951c0dcfc4e38e36cb2e50dd814fcb776c16d8dfddd0f19531ea042caeb",
+    "seed": "9997833502981835750",
+    "performance": {
+      "kind": "btc-ledger/v1",
+      "metrics": {
+        "score_pbtc": "1074445856629",
+        "final_pbtc": "1104286646674",
+        "keep_num": "1073897405293",
+        "keep_den": "1103722963094",
+        "drawdown_ppm": 27022,
+        "trades": 5,
+        "rejected": 0,
+        "lines": 864,
+        "fees_pbtc": "7824466547",
+        "per_asset": [
+          {
+            "asset": "ETH",
+            "trades": 0,
+            "fees_pbtc": "0"
+          },
+          {
+            "asset": "SOL",
+            "trades": 1,
+            "fees_pbtc": "1566859312"
+          },
+          {
+            "asset": "RAY",
+            "trades": 4,
+            "fees_pbtc": "6257607235"
+          }
+        ],
+        "constraints": {
+          "min_trades": 1,
+          "trades_ok": true,
+          "compliant": true
+        }
+      }
+    },
+    "cost": {
+      "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+      "micro_usd": null,
+      "priced_micro_usd": "0",
+      "lines": 0,
+      "unpriced_lines": 0,
+      "partial_lines": 0,
+      "inconsistent_lines": 0,
+      "tokens": {
+        "input": "0",
+        "output": "0",
+        "cache_read": "0",
+        "cache_write_5m": "0",
+        "cache_write_1h": "0",
+        "reasoning": "0"
+      },
+      "models": [],
+      "provenance": "none"
+    },
+    "authorship": {
+      "algo_version": 11,
+      "lines_total": 756,
+      "authored": 0,
+      "pasted": 0,
+      "read": 0,
+      "absent": 756,
+      "authored_coverage": "0.000000000",
+      "micro_usd_per_surviving_line": null,
+      "dead_spend": null
+    },
+    "eligibility": {
+      "ranked": true,
+      "prize_eligible": false,
+      "efficiency_eligible": false,
+      "reasons": [
+        "no_transcripts",
+        "cost_unpriced"
+      ]
+    },
+    "flags": []
+  },
+  "result_sha256": "84ab9befa740855f65f785a4cd7a84e7b8167eec7707607762d582dccf4236c9",
+  "action_log_sha256": "fd6ba951c0dcfc4e38e36cb2e50dd814fcb776c16d8dfddd0f19531ea042caeb",
+  "l1": {
+    "reproduced": true,
+    "error": null
+  },
+  "mismatches": [
+    "node: the server's grader process runs node v26.13.1, this one node v24.22.1. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+  ],
+  "expected": null,
+  "notes": [
+    "process driver: the bot ran on this machine unisolated and the score records no image digest; a server grading in its docker sandbox records one, so only a server on the process driver (a dev server) records this result_sha256"
+  ],
+  "stderr_tail": ""
+}
